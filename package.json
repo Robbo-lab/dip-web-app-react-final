@@ -1,6 +1,6 @@
 {
   "name": "dip-web-app-react-app-final",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "React teaching app with local development and GitHub Pages deployment.",
   "scripts": {
     "start": "webpack serve --mode development",
@@ -16,28 +16,28 @@
   "homepage": "https://robbo-lab.github.io/dip-web-app-react-final/",
   "dependencies": {
     "bulma": "^1.0.4",
-    "react": "19.2",
-    "react-dom": "19.2",
-    "react-router": "^7.10.1"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7"
   },
   "devDependencies": {
-    "@babel/core": "^7.28.0",
-    "@babel/preset-env": "^7.28.0",
-    "@babel/preset-react": "^7.27.1",
-    "@eslint/js": "^9.39.2",
-    "babel-loader": "^10.0.0",
-    "css-loader": "^7.1.2",
-    "eslint": "^9.39.2",
-    "eslint-config-prettier": "^10.1.8",
+    "@babel/core": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-react": "^7.29.17",
+    "@eslint/js": "^9.39.5",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react": "^7.37.5",
-    "eslint-plugin-react-hooks": "^7.0.1",
-    "gh-pages": "^5.0.0",
-    "globals": "^16.5.0",
-    "html-webpack-plugin": "^5.6.3",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "gh-pages": "^6.3.0",
+    "globals": "^17.15.0",
+    "html-webpack-plugin": "^5.6.8",
     "style-loader": "^4.0.0",
-    "webpack": "^5.100.2",
-    "webpack-cli": "^6.0.1",
-    "webpack-dev-server": "^6.1.0"
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
   },
   "private": true,
   "engines": {

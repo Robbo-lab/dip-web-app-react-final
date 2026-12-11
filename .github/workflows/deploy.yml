@@ -37,6 +37,8 @@ jobs:
         run: npm run lint
 
       - name: Build React app
+        env:
+          NASA_API_KEY: ${{ secrets.NASA_API_KEY }}
         run: npm run build
 
       - name: Deploy to GitHub Pages
